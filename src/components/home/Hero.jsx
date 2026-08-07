@@ -4,51 +4,42 @@ function Hero() {
   return (
     <section className="hero">
 
-      <div className="container hero-container">
+      {/* Background Image */}
+      <div className="hero-bg"></div>
 
-        <div className="hero-left">
+      {/* Hero Content */}
+      <div className="hero-content">
 
-          <span className="hero-subtitle">
-            Welcome to
-          </span>
+        <p className="hero-small-title">
+          Welcome to
+        </p>
 
-          <h1>
-            <span className="green">GreenLeaf</span><br />
-            Academic Press
-          </h1>
+        <h1 className="hero-title">
+          GreenLeaf
+          <br />
+          Academic Press
+        </h1>
 
-          <p>
-            GreenLeaf Academic Press is dedicated to publishing
-            high-quality academic books that inspire knowledge,
-            support research, and contribute to global education.
-          </p>
+        <h2 className="hero-subtitle">
+          Publishing Quality Academic Books
+          <br />
+          with Global Standards
+        </h2>
 
-          <h3>
-            Publishing Quality Academic Books
-            <br />
-            with Global Standards
-          </h3>
+        <p className="hero-description">
+          "Empowering educators, researchers, and authors
+          through high-quality academic publishing."
+        </p>
 
-          <div className="hero-buttons">
+        <div className="hero-buttons">
 
-            <button className="btn-primary">
-              Publish Your Book
-            </button>
+          <a href="/books" className="btn-green">
+            📖 Explore Our Books
+          </a>
 
-            <button className="btn-secondary">
-              View Catalogue
-            </button>
-
-          </div>
-
-        </div>
-
-        <div className="hero-right">
-
-          <img
-            src="/images/hero/hero-book.png"
-            alt="Academic Book"
-          />
+          <a href="/publish" className="btn-gold">
+            ✈ Publish With Us
+          </a>
 
         </div>
 

@@ -1,0 +1,151 @@
+/* ===========================
+   Welcome | Vision | Mission
+=========================== */
+
+.welcome-section {
+  width: 100%;
+  background: #fffefb;
+  padding: 55px 0;
+}
+
+.welcome-container {
+  width: 92%;
+  max-width: 1400px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.welcome-card {
+  padding: 20px 38px 20px;
+  border-right: 1px solid #e6e6e6;
+}
+
+.welcome-card:last-child {
+  border-right: none;
+}
+
+/* ===========================
+   Icon
+=========================== */
+
+.icon-circle {
+  width: 62px;
+  height: 62px;
+  background: #0f6b36;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.icon-circle svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.welcome-card h2 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  color: #0f5b33;
+  line-height: 1.25;
+  margin-bottom: 22px;
+}
+
+/* ===========================
+   Paragraph
+=========================== */
+
+.welcome-card p {
+  font-size: 17px;
+  line-height: 2;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* ===========================
+   Mission List
+=========================== */
+
+.welcome-card ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.welcome-card li {
+  font-size: 17px;
+  color: #333;
+  line-height: 2;
+  margin-bottom: 6px;
+}
+
+.welcome-card li::marker {
+  color: #0f6b36;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 992px) {
+
+  .welcome-container {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-card {
+    border-right: none;
+    border-bottom: 1px solid #e6e6e6;
+    padding: 40px 20px;
+  }
+
+  .welcome-card:last-child {
+    border-bottom: none;
+  }
+
+  .welcome-card h2 {
+    font-size: 24px;
+  }
+
+  .welcome-card p,
+  .welcome-card li {
+    font-size: 16px;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .welcome-section {
+    padding: 40px 0;
+  }
+
+  .welcome-card {
+    padding: 30px 18px;
+  }
+
+  .icon-circle {
+    width: 56px;
+    height: 56px;
+  }
+
+  .icon-circle svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .welcome-card h2 {
+    font-size: 22px;
+  }
+
+}

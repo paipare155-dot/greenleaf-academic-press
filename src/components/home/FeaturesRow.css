@@ -1,0 +1,173 @@
+/* ===========================
+   FEATURES SECTION
+=========================== */
+
+.features-section{
+    width:100%;
+    background:#fff;
+    padding:30px 0 20px;
+}
+
+.features-container{
+    max-width:1400px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+}
+
+.feature-column{
+    padding:28px 42px;
+    min-height:640px;
+}
+
+.feature-column:not(:last-child){
+    border-right:1px solid #d9d9d9;
+}
+
+
+/* ===========================
+   TITLE
+=========================== */
+
+.feature-title{
+    display:flex;
+    align-items:flex-start;
+    gap:18px;
+    margin-bottom:34px;
+}
+
+.circle-icon{
+    width:58px;
+    height:58px;
+    background:#0b6f3a;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:27px;
+    flex-shrink:0;
+}
+
+.feature-title h2{
+    margin:0;
+    color:#0c5d31;
+    font-size:28px;
+    font-family:Georgia,serif;
+    line-height:1.2;
+    font-weight:700;
+}
+
+
+/* ===========================
+   WHY CHOOSE
+=========================== */
+
+.feature-content{
+    margin-left:8px;
+}
+
+.feature-item{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:18px;
+    font-size:18px;
+    color:#163d25;
+}
+
+.check{
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    background:#0b6f3a;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:13px;
+    font-weight:bold;
+    flex-shrink:0;
+}
+
+
+/* ===========================
+   PROCESS
+=========================== */
+
+.process-list{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-top:10px;
+}
+
+.process-box{
+    width:235px;
+    background:#fff;
+    border:1px solid #d8d8d8;
+    border-radius:5px;
+    text-align:center;
+    padding:8px;
+    font-size:16px;
+    color:#214628;
+    box-shadow:0 1px 4px rgba(0,0,0,.08);
+}
+
+.arrow{
+    color:#0b6f3a;
+    font-size:21px;
+    line-height:16px;
+    margin:3px 0;
+}
+
+
+/* ===========================
+   SERVICES
+=========================== */
+
+/* ===========================
+   SERVICES
+=========================== */
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.service-icon {
+    width: 55px;          /* Increased from 30px */
+    min-width: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    color: #0b6f3a;
+    flex-shrink: 0;
+}
+
+.service-item span:last-child {
+    font-size: 18px;
+    color: #163d25;
+    line-height: 1.4;
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1100px){
+
+.features-container{
+    grid-template-columns:1fr;
+}
+
+.feature-column{
+    border-right:none!important;
+    border-bottom:1px solid #ddd;
+}
+
+}
